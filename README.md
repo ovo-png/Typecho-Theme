@@ -89,7 +89,7 @@ Typecho-Theme/
 └── LICENSE.txt
 ```
 
-3. 将下载好的 Zip 压缩包解压到 `usr/themes/` 目录中：
+3. 将下载好的 压缩包 解压到 `usr/themes/` 目录中：
 
 ```text
 网站
