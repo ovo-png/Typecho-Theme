@@ -1,6 +1,6 @@
 # Typecho-Theme
 
-[![版本](https://img.shields.io/badge/版本-1.0.0-007EC6?style=for-the-badge)](https://github.com/ovo-png/Typecho-Theme)
+[![版本](https://img.shields.io/badge/版本-1.0-007EC6?style=for-the-badge)](https://github.com/ovo-png/Typecho-Theme)
 [![许可证](https://img.shields.io/badge/许可证-MIT-blue?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Typecho](https://img.shields.io/badge/Typecho-1.2.x-2E8B57?style=for-the-badge)](https://typecho.org/)
 [![PHP](https://img.shields.io/badge/PHP-8.x-777BB4?style=for-the-badge&logo=php)](https://www.php.net/)
