@@ -68,7 +68,7 @@ Typecho-Theme/
 | 点赞功能 | √ |
 | 删除评论功能 | √ |
 | 分化等级 | x |
-
+| 播放器支持格式 | mp3 / m4a / aac / ogg / wav / flac |
 
 ## 效果图
 
